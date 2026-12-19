@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/u-kilnforge-auto-the-funniest-three-word-production-793ef318/linken732453239-bot/kilnforge-auto-the-funniest-three-word/rank.svg)](https://make.fun/bounty/u-kilnforge-auto-the-funniest-three-word-production-793ef318/leaderboard)
 [![reward](https://make.fun/badge/u-kilnforge-auto-the-funniest-three-word-production-793ef318/linken732453239-bot/kilnforge-auto-the-funniest-three-word/reward.svg)](https://make.fun/bounty/u-kilnforge-auto-the-funniest-three-word-production-793ef318)
 
-The Funniest Three-Word Production Outage Alert
+It's just restarting.
 
 ## Run it
 ```sh
